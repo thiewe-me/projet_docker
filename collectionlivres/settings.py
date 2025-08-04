@@ -1,0 +1,1 @@
+# collectionlivres/settings.py (contenu factice)

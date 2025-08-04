@@ -1,0 +1,1 @@
+# collectionlivres_app/admin.py (contenu factice)

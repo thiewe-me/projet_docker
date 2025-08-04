@@ -1,0 +1,1 @@
+# collectionlivres_app/models.py (contenu factice)

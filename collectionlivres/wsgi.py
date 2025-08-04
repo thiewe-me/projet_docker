@@ -1,0 +1,1 @@
+# collectionlivres/wsgi.py (contenu factice)

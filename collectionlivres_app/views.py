@@ -1,0 +1,1 @@
+# collectionlivres_app/views.py (contenu factice)

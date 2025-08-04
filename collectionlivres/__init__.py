@@ -1,0 +1,1 @@
+# collectionlivres/__init__.py (contenu factice)
